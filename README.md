@@ -1,17 +1,38 @@
-# viselitsa
+# 🎪 HangmanGame (viselitsa)
 
-A new Flutter project.
+> Классическая игра «Виселица» на Flutter — с поддержкой нескольких игроков и подсчётом очков.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Возможности
 
-A few resources to get you started if this is your first Flutter project:
+- 👥 Настройка игроков перед стартом (`player_setup_screen`)
+- ✍️ Ввод загаданного слова (`word_input_screen`)
+- 🎮 Экран игры с отрисовкой виселицы (`game_screen`, `hangman_widget`)
+- 🏆 Экран результатов и таблица очков (`results_screen`, `player_score_display`)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📂 Структура
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# HangmanGame
+```
+lib/
+├── models/
+│   ├── player.dart       # модель игрока
+│   └── game_state.dart   # состояние игры
+├── screens/
+│   ├── player_setup_screen.dart
+│   ├── word_input_screen.dart
+│   ├── game_screen.dart
+│   └── results_screen.dart
+└── widgets/
+    ├── hangman_widget.dart
+    └── player_score_display.dart
+```
+
+## 🏃 Запуск
+
+```bash
+flutter pub get
+flutter run
+```
+
+Кроссплатформенно: iOS, Android, Web, Windows, Linux, macOS.
